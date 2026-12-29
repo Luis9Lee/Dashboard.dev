@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Dashboard de KPIs — Grupo PD",
+  "description": "Dashboard de KPIs mensais para o Grupo Próximo Degrau com visualização em Modo Análise e Modo TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
